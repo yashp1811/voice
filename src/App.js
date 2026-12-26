@@ -4,7 +4,7 @@ import './index.css';
 
 const App = () => {
   const [phoneNumber, setPhoneNumber] = useState('');
-  const [conversation, setConversation] = useState([]);
+  const [conversation] = useState([]);
 
   const handleCall = async () => {
     try {
